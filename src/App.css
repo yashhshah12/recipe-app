@@ -1,0 +1,111 @@
+body{
+    background: #1e1e1e;
+    color: #ffff;
+    font-family: Arial;
+}
+.container{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+.control{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.control *{
+    padding: 10px;
+}
+.control input{
+    width: 200px ;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill , minmax(220px,1fr));
+    gap: 20px;
+}
+.meal-card{
+     background:#2b2b2b;
+     border-radius: 10px;
+     padding: 10px;
+     transition: 0.3s;
+}
+.meal-card:hover{
+    transform: scale(1.05);
+}
+.meal-card img{
+    height: 230px;
+    width: 100%;
+     border-radius: 10px;
+}
+
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+.modal-content{
+  background:white;
+  color:black;
+  padding:20px;
+  max-width:600px;
+  width:90%;
+  border-radius:10px;
+  max-height:90vh;
+  overflow-y:auto;  
+}
+.modal-content img{
+    height: 300px;
+    width: 300px;
+   
+}
+.modal *{
+    color: black;
+}
+   
+
+.error-message{
+grid-column: 1 / -1;
+text-align: center;
+}
+
+.skeleton-card{
+ background: #252525;
+    height: 220px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.skeleton{
+    background: linear-gradient(90deg ,
+    #2b2b2b 25%, 
+    #3b3b3b 50%, 
+    #2b2b2b 75%
+    );
+    background-size: 400% 100% ;
+    animation: shimmer 1.6s infinite linear;
+}
+.skeleton-img{
+    height: 180px;
+    width: 100%;
+}
+.skeleton-text{
+ margin: 10px 5px;
+ border-radius: 10px;   
+ height: 15px;
+}
+@keyframes shimmer {
+    0%{
+        background-position: 100%  0;
+
+    }
+    100%{
+        background-position: -100% 0;
+    }
+}
